@@ -8,16 +8,18 @@ if(!root)return;
 var AX=["log","lang","care","tech","acc","act","sci"];
 var AXN={
   kk:{log:"Логика және сандар",lang:"Тіл және сөз",care:"Адамдармен жұмыс",tech:"Цифрлық технологиялар",acc:"Дәлдік және тәртіп",act:"Қозғалыс және энергия",sci:"Зерттеу және тәжірибе"},
-  ru:{log:"Логика и числа",lang:"Язык и слово",care:"Работа с людьми",tech:"Цифровые технологии",acc:"Точность и порядок",act:"Движение и энергия",sci:"Исследование и опыт"}
+  ru:{log:"Логика и числа",lang:"Язык и слово",care:"Работа с людьми",tech:"Цифровые технологии",acc:"Точность и порядок",act:"Движение и энергия",sci:"Исследование и опыт"},
+  en:{log:"Logic and numbers",lang:"Language and words",care:"Working with people",tech:"Digital technologies",acc:"Accuracy and order",act:"Movement and energy",sci:"Research and experiment"}
 };
 var AXS={
   kk:{log:"Логика",lang:"Тіл",care:"Адамдар",tech:"Цифр",acc:"Дәлдік",act:"Қозғалыс",sci:"Зерттеу"},
-  ru:{log:"Логика",lang:"Язык",care:"Люди",tech:"Цифра",acc:"Точность",act:"Движение",sci:"Опыт"}
+  ru:{log:"Логика",lang:"Язык",care:"Люди",tech:"Цифра",acc:"Точность",act:"Движение",sci:"Опыт"},
+  en:{log:"Logic",lang:"Language",care:"People",tech:"Digital",acc:"Accuracy",act:"Movement",sci:"Research"}
 };
 
 var UI={
 kk:{
- eyebrow:"Профориентация",
+ eyebrow:"Кәсіптік бағдар",
  h1:"Қабілетіңе сай мамандықты тап",
  sub:"14 қысқа тұжырымға баға бер, ұнайтын пәндеріңді белгіле. Алгоритм қабілет профилін құрып, оны колледждің 13 білім беру бағдарламасымен салыстырады.",
  tracksLabel:"Қай сыныптан кейін түсесің?",
@@ -34,7 +36,7 @@ kk:{
  methodS:"Алгоритм қалай есептейді",
  methodB:"Әр бағыт екі тұжырыммен өлшенеді (1–5 балл), таңдаған пәндер аздап қосымша салмақ береді. Профиль өзіңнің орташа деңгейіңе қатысты нормаланады, сондықтан ең күшті жақтарың көрінеді. Әр бағдарламаның өз «саусақ ізі» бар, яғни жеті бағыт бойынша талап профилі. Сәйкестік деген сенің профилің мен сол саусақ ізінің салмақталған ұқсастығы. Бұл ережеге негізделген есептеу, нейрожелі емес.",
  lblSpec:"Мамандық",lblQual:"Біліктілік",lblJobs:"Қайда жұмыс істейсің",lblDur:"Оқу мерзімі",
- exit:"← Профориентация",back:"← Артқа",kbd:"1–5 пернелері де жұмыс істейді",
+ exit:"← Кәсіптік бағдар",back:"← Артқа",kbd:"1–5 пернелері де жұмыс істейді",
  sc:["Мүлде келіспеймін","Келіспеймін","Бейтарап","Келісемін","Толық келісемін"],
  chips9:"Қай сабақтар саған ұнайды?",chips11:"ҰБТ-ға қай пәндерді таңдайсың немесе таңдағың келеді?",
  chipsHint:"Бірнешеуін белгілеуге болады. Ештеңе таңдамасаң да болады.",showRes:"Нәтижені көру",
@@ -48,7 +50,11 @@ kk:{
  disc:"Бұл тест кеңес қана, диагноз емес. Шешімді отбасыңмен, мұғалімдеріңмен және колледждің қабылдау комиссиясымен талқыла.",
  termNote:"Оқу мерзімі сайттағы «Мамандықтар» бетіне сәйкес берілген. Нақтысын қабылдау комиссиясынан сұра.",
  appNote:"Қолданбалы бакалавр бағдарламасы тек 11-сыныптан кейін ашық. Түлектер университеттің экономика жоғары мектебінде қысқартылған мерзімде (2 жыл) оқуын жалғастыра алады.",
- clarify:"нақтылаңыз"
+ clarify:"нақтылаңыз",
+ qLabel:"Тұжырым ",lastStep:"Соңғы қадам",
+ why:"Профильде «{a}» және «{b}» бағыттары күшті, ал бұл бағдарлама дәл соларға сүйенеді.",
+ grow:"Дамыту аймағы: «{a}». Бұл бағдарлама үшін маңызды, бірақ оқу барысында жаттықтыруға болады.",
+ kick:"№{n} сәйкестік бойынша",dur9:"3 жыл 10 ай",dur11:"2 жыл 10 ай"
 },
 ru:{
  eyebrow:"Профориентация",
@@ -82,7 +88,49 @@ ru:{
  disc:"Тест — это подсказка, а не диагноз. Обсуди решение с семьёй, учителями и приёмной комиссией колледжа.",
  termNote:"Срок обучения указан по странице «Мамандықтар» этого сайта. Точные сроки уточняй в приёмной комиссии.",
  appNote:"Программа прикладного бакалавра доступна только после 11 класса. Выпускники могут продолжить обучение в экономической высшей школе университета по сокращённой программе (2 года).",
- clarify:"уточните"
+ clarify:"уточните",
+ qLabel:"Утверждение ",lastStep:"Последний шаг",
+ why:"В твоём профиле выделяются «{a}» и «{b}», а именно на них опирается эта программа.",
+ grow:"Зона роста: «{a}». Для этой программы это важно, но навык можно развить в процессе обучения.",
+ kick:"№{n} по совпадению",dur9:"3 года 10 мес.",dur11:"2 года 10 мес."
+},
+en:{
+ eyebrow:"Career guidance",
+ h1:"Find the program that fits your abilities",
+ sub:"Rate 14 short statements and mark the subjects you like. The algorithm builds your ability profile and compares it with the college's 13 educational programs.",
+ tracksLabel:"After which grade are you applying?",
+ t9:"After grade 9",t9s:"Questions about school life and interests.",
+ t11:"After grade 11",t11s:"Practical situations and questions about UNT subjects.",
+ start:"Start",
+ heroCap:"Every program has its own “fingerprint”",
+ heroAria:"Radar chart showing the ability requirements of the programs",
+ resAria:"Radar chart of your profile and the requirements of the selected program",
+ howTitle:"How it works",
+ s1t:"You answer",s1d:"Rate each statement from 1 to 5 and mark the subjects you like.",
+ s2t:"A profile is built",s2d:"Your ability profile across seven areas appears on a radar chart.",
+ s3t:"We compare",s3d:"Each program has its own requirement profile. You will see the closest ones.",
+ methodS:"How the algorithm calculates",
+ methodB:"Each area is measured by two statements (1–5 points); selected subjects add a small extra weight. The profile is normalized to your own average level, so your strongest sides stand out. Each program has its own “fingerprint”, a requirement profile across the seven areas. The match is the weighted similarity between your profile and that fingerprint. This is a rule-based calculation, not a neural network.",
+ lblSpec:"Program",lblQual:"Qualification",lblJobs:"Where you can work",lblDur:"Duration of study",
+ exit:"← Career guidance",back:"← Back",kbd:"Keys 1–5 work too",
+ sc:["Strongly disagree","Disagree","Neutral","Agree","Strongly agree"],
+ chips9:"Which school subjects do you like?",chips11:"Which UNT subjects are you choosing or would like to choose?",
+ chipsHint:"You can select several. You can also select none.",showRes:"Show result",
+ resTitle:"Your ability profile",
+ resSub:"The profile is shown relative to your own average level: the areas that extend furthest are your strongest sides.",
+ legYou:"You",rankTitle:"Program ranking",rankHint:"Click a program to see its “fingerprint” on the chart.",
+ no9:"Applied bachelor programs are available only after grade 11, so they are not in this ranking.",
+ match:"match",retake:"Take again",other9:"Take it for grade 11",other11:"Take it for grade 9",
+ toAdm:"Admission procedure",toProg:"List of programs",
+ flat:"Your answers were all at the same level, so the profile came out flat. Try rating with more confidence and more difference.",
+ disc:"This test is only advice, not a diagnosis. Discuss your decision with your family, teachers and the college admission office.",
+ termNote:"Study duration matches the “Programs” page of this site. Please confirm exact terms with the admission office.",
+ appNote:"The applied bachelor program is open only after grade 11. Graduates can continue at the university's Higher School of Economics on a shortened track (2 years).",
+ clarify:"to be confirmed",
+ qLabel:"Statement ",lastStep:"Final step",
+ why:"Your profile stands out in “{a}” and “{b}”, and this program relies exactly on them.",
+ grow:"Growth area: “{a}”. It matters for this program, but the skill can be developed during your studies.",
+ kick:"#{n} by match",dur9:"3 yrs 10 mo",dur11:"2 yrs 10 mo"
 }};
 
 /* 13 бағдарлама: сайттағы кестемен бірдей (код, біліктілік, мерзім). w = талап профилі [log,lang,care,tech,acc,act,sci] */
@@ -154,6 +202,24 @@ var PROGS=[
  jobs:{kk:"Өндірістік зертхана, экология мен сапаны бақылау",ru:"Заводская лаборатория, экология, контроль качества"}}
 ];
 
+/* Ағылшынша мәтіндер: бағдарламалар */
+var PEN={
+pre:{name:"Preschool education and upbringing",qual:"Educator at a preschool education and upbringing organization",desc:"You guide the development of the youngest children in kindergarten and pre-school classes.",jobs:"Kindergarten educator, teacher of a pre-school preparation group"},
+pri:{name:"Pedagogy and methodology of primary education",qual:"Primary school teacher",desc:"You teach primary school pupils to read, count and think.",jobs:"Primary school teacher, after-school group educator"},
+priab:{name:"Pedagogy and methodology of primary education",qual:"Applied bachelor",desc:"You master primary teaching methodology in greater depth and handle more complex pedagogical tasks.",jobs:"Primary school teacher, assistant methodologist"},
+pe:{name:"Physical education and sports",qual:"Physical education teacher",desc:"You teach pupils movement, the rules of sport and a healthy lifestyle.",jobs:"School teacher, sports club coach"},
+peab:{name:"Physical education and sports",qual:"Applied bachelor of physical education",desc:"You master physical education in depth and prepare to lead training sessions and sports clubs.",jobs:"PE teacher, club coach, sports event organizer"},
+kaz:{name:"Teaching language and literature in basic secondary education",qual:"Teacher of Kazakh language and literature",desc:"You teach Kazakh language and literature and shape pupils' speech culture.",jobs:"Language teacher in a basic school, club leader"},
+rus:{name:"Teaching language and literature in basic secondary education",qual:"Teacher of Russian language and literature",desc:"You teach Russian language and literature and develop pupils' written and spoken speech.",jobs:"Language teacher in a basic school, club leader"},
+eng:{name:"Teaching language and literature in basic secondary education",qual:"Foreign language teacher",desc:"You teach a foreign language and introduce pupils to another culture.",jobs:"Foreign language teacher in a basic school, language course instructor"},
+trn:{name:"Translation studies (by type)",qual:"Translator",desc:"You convey texts and speech accurately from one language into another.",jobs:"Translation bureau, translator in a company or government body"},
+acc:{name:"Accounting and audit",qual:"Accountant",desc:"You keep the organization's financial records, documents and reports.",jobs:"Company accountant, assistant auditor"},
+law:{name:"Jurisprudence",qual:"Lawyer",desc:"You apply legal norms and help people with legal matters.",jobs:"Lawyer, consultant, legal department specialist"},
+sof:{name:"Software (by type)",qual:"Information systems technician",desc:"You build and maintain programs and information systems.",jobs:"Assistant programmer, system administrator, technical support"},
+lab:{name:"Laboratory technology",qual:"Chemical analysis laboratory technician",desc:"You analyze the composition of substances and take measurements in a laboratory.",jobs:"Industrial laboratory, ecology and quality control"}
+};
+PROGS.forEach(function(p){var e=PEN[p.id];p.name.en=e.name;p.qual.en=e.qual;p.desc.en=e.desc;p.jobs.en=e.jobs});
+
 /* Тұжырымдар: әр бағыт екі рет өлшенеді */
 var ITEMS={
 9:[
@@ -189,6 +255,12 @@ var ITEMS={
 ["sci","Заттың құрамын химиялық әдіспен анықтау маған қызық.","Мне интересно определять состав вещества химическими методами."]
 ]};
 
+var ITEMS_EN={
+9:["I'm happy when I solve problems and find the answer myself.","Writing texts or speaking in front of the class is easy for me.","I like helping small children and playing with them.","I'm curious how programs and apps work.","It matters to me that my notebooks and documents are always in order.","Sports and active games give me energy.","I want to do chemistry or biology experiments with my own hands.","I like solving puzzles, rebuses and logic games.","Learning a new language and memorizing words interests me.","I feel good when I explain a topic to my classmates.","I'd like to try making a website, a game or a bot.","When working with numbers and tables, I try not to make mistakes.","I prefer active work to sitting in one place for long.","I enjoy observing how substances and their properties change."],
+11:["I like breaking a complex problem into parts and solving it step by step.","I can express my thoughts clearly in writing and in speech.","I want to teach people and see how they grow.","Programming and working with information systems interest me.","I feel responsible when working with reports, documents and invoices.","I do sports regularly or dream of becoming a coach.","Measuring and analyzing in a laboratory is my way of working.","I find it interesting to spot patterns in data and draw conclusions.","I enjoy accurately translating a text from one language into another.","I'm good at understanding another person's situation and supporting them.","I quickly master new digital tools.","I'm comfortable making decisions based on rules and laws.","I like organizing team games and competitions.","I'm interested in determining a substance's composition by chemical methods."]
+};
+[9,11].forEach(function(k){ITEMS[k].forEach(function(it,i){it[3]=ITEMS_EN[k][i]})});
+
 var CHIPS=[
 {id:"math",ax:{log:.12,acc:.08},kk:"Математика",ru:"Математика"},
 {id:"inf",ax:{tech:.14,log:.06},kk:"Информатика",ru:"Информатика"},
@@ -203,14 +275,15 @@ var CHIPS=[
 {id:"art",ax:{care:.08,lang:.04},kk:"Музыка және көркем еңбек",ru:"Музыка и искусство"}
 ];
 
+var CHEN={math:"Mathematics",inf:"Computer science",phys:"Physics",chem:"Chemistry",bio:"Biology",kaz:"Kazakh language and literature",rus:"Russian language and literature",eng:"English",hist:"History and fundamentals of law",pe:"Physical education",art:"Music and art"};
+CHIPS.forEach(function(c){c.en=CHEN[c.id]});
+
 /* ---------- state ---------- */
-var lang="kk",track=null,view="home",step=0,answers=[],chips={},prof=null,scored=[],sel=null,locked=false;
+var lang=window.SITE_LANG||"kk",track=null,view="home",step=0,answers=[],chips={},prof=null,scored=[],sel=null,locked=false;
 var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function $(s){return root.querySelector(s)}
 function $$(s){return Array.prototype.slice.call(root.querySelectorAll(s))}
 function t(k){return UI[lang][k]}
-function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
-function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
 function ax(i){return AXN[lang][AX[i]]}
 function pool(){return PROGS.filter(function(p){return track===11||!p.app})}
@@ -284,11 +357,16 @@ function applyI18n(){
   $$("[data-pf-aria]").forEach(function(n){n.setAttribute("aria-label",t(n.getAttribute("data-pf-aria")))});
   $("#pf-other").textContent=track===9?t("other9"):t("other11");
 }
+function fillTable(){
+  PROGS.forEach(function(p){
+    var n=document.querySelector('[data-pn="'+p.id+'"]'),q=document.querySelector('[data-pq="'+p.id+'"]');
+    if(n)n.textContent=p.name[lang];if(q)q.textContent=p.qual[lang];
+  });
+}
 function setLang(l){
-  lang=l;store("pf-lang",l);
+  lang=l;
   root.setAttribute("lang",l);
-  $$("[data-pf-lang]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-pf-lang")===l?"true":"false")});
-  applyI18n();radarLabels(heroR);heroShow(heroIdx,false);
+  applyI18n();fillTable();radarLabels(heroR);heroShow(heroIdx,false);
   $$("#pf-heroDots button").forEach(function(b,i){b.setAttribute("aria-label",HERO[i].qual[l])});
   if(view==="quiz")renderQuiz();
   if(view==="result")renderResult(true);
@@ -316,8 +394,8 @@ function renderQuiz(){
   $("#pf-qprog").setAttribute("aria-valuenow",String(pct));
   $("#pf-qback").style.visibility=step===0?"hidden":"visible";
   if(step<14){
-    var it=ITEMS[track][step],txt=it[lang==="kk"?1:2];
-    var n=(lang==="kk"?"Тұжырым ":"Утверждение ")+(step+1)+" / 14",labs=t("sc");
+    var it=ITEMS[track][step],txt=it[{kk:1,ru:2,en:3}[lang]];
+    var n=t("qLabel")+(step+1)+" / 14",labs=t("sc");
     var btns=[1,2,3,4,5].map(function(v){
       return '<button type="button" class="pf-sc" data-v="'+v+'" aria-pressed="'+(answers[step]===v)+'"><b>'+v+'</b><span>'+labs[v-1]+'</span></button>';
     }).join("");
@@ -325,7 +403,7 @@ function renderQuiz(){
     $$("#pf-qcard .pf-sc").forEach(function(b){b.addEventListener("click",function(){answer(parseInt(b.getAttribute("data-v"),10))})});
   }else{
     var cs=CHIPS.map(function(c){return '<button type="button" class="pf-chip" data-c="'+c.id+'" aria-pressed="'+(!!chips[c.id])+'">'+c[lang]+'</button>'}).join("");
-    card.innerHTML='<div class="pf-qn">'+(lang==="kk"?"Соңғы қадам":"Последний шаг")+' · 15 / 15</div><h2 class="pf-qtext">'+t(track===9?"chips9":"chips11")+'</h2><div class="pf-chips">'+cs+'</div><p class="pf-hint">'+t("chipsHint")+'</p><div><button type="button" class="btn" id="pf-go">'+t("showRes")+'</button></div>';
+    card.innerHTML='<div class="pf-qn">'+t("lastStep")+' · 15 / 15</div><h2 class="pf-qtext">'+t(track===9?"chips9":"chips11")+'</h2><div class="pf-chips">'+cs+'</div><p class="pf-hint">'+t("chipsHint")+'</p><div><button type="button" class="btn" id="pf-go">'+t("showRes")+'</button></div>';
     $$("#pf-qcard .pf-chip").forEach(function(b){b.addEventListener("click",function(){
       var id=b.getAttribute("data-c");chips[id]=!chips[id];b.setAttribute("aria-pressed",String(!!chips[id]));
     })});
@@ -359,10 +437,7 @@ function score(u,p){
   if(p.subj&&chips[p.subj])s+=4;   /* сәйкес пәнді таңдаса, бағдарлама сәл жоғарылайды */
   return Math.min(99,s);
 }
-function dur(){
-  if(lang==="kk")return track===9?"3 жыл 10 ай":"2 жыл 10 ай";
-  return track===9?"3 года 10 мес.":"2 года 10 мес.";
-}
+function dur(){return t(track===9?"dur9":"dur11")}
 
 /* ---------- result ---------- */
 var resR=null;
@@ -388,15 +463,11 @@ function renderDetail(){
   $("#pf-legSpec").textContent=p.qual[lang];
   var order=AX.map(function(a,i){return {i:i,v:Math.min(p.w[i],u[i])}}).sort(function(a,b){return b.v-a.v});
   var a1=ax(order[0].i),a2=ax(order[1].i);
-  var why=lang==="kk"
-    ?"Профильде «"+a1+"» және «"+a2+"» бағыттары күшті, ал бұл бағдарлама дәл соларға сүйенеді."
-    :"В твоём профиле выделяются «"+a1+"» и «"+a2+"», а именно на них опирается эта программа.";
+  var why=t("why").replace("{a}",a1).replace("{b}",a2);
   var gi=-1,gv=.2;
   AX.forEach(function(a,i){var d=p.w[i]-u[i];if(d>gv){gv=d;gi=i}});
-  var grow=gi<0?"":(lang==="kk"
-    ?"Дамыту аймағы: «"+ax(gi)+"». Бұл бағдарлама үшін маңызды, бірақ оқу барысында жаттықтыруға болады."
-    :"Зона роста: «"+ax(gi)+"». Для этой программы это важно, но навык можно развить в процессе обучения.");
-  var kick=lang==="kk"?"№"+(row+1)+" сәйкестік бойынша":"№"+(row+1)+" по совпадению";
+  var grow=gi<0?"":t("grow").replace("{a}",ax(gi));
+  var kick=t("kick").replace("{n}",row+1);
   var term=p.unclear?t("clarify"):dur();
   $("#pf-detail").innerHTML=
    '<div class="pf-kick">'+kick+'</div><h3>'+p.qual[lang]+'</h3><p class="pf-sub">'+p.name[lang]+'</p>'+
@@ -417,9 +488,8 @@ function renderDetail(){
 
 /* ---------- wiring ---------- */
 function init(){
-  var saved=load("pf-lang");if(saved==="ru"||saved==="kk")lang=saved;
   initHero();
-  $$("[data-pf-lang]").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-pf-lang"))})});
+  window.addEventListener("sitelangchange",function(e){setLang(e.detail)});
   $$(".pf-track").forEach(function(b){b.addEventListener("click",function(){startQuiz(parseInt(b.getAttribute("data-track"),10))})});
   $("#pf-exit").addEventListener("click",function(){show("home")});
   $("#pf-qback").addEventListener("click",function(){if(step>0&&!locked){step--;renderQuiz()}});

@@ -58,3 +58,11 @@ nav::-webkit-scrollbar{display:none}nav a{flex:none;padding:8px 14px;font-size:.
 .tools button,.tools input,.tools select{width:100%;min-width:0}
 .card img{height:180px}iframe{height:260px}.contacts li{padding:12px}
 }
+
+/* тіл ауыстырғыш (жоғарғы оң жақ) */
+header.top .brand{min-width:0;flex:1}
+.langsw{display:flex;gap:6px;flex:none;margin-left:auto}
+.langsw button{background:transparent;border:2px solid rgba(255,255,255,.6);color:#fff;font:700 .9rem "PT Sans",system-ui,sans-serif;padding:6px 13px;border-radius:999px;cursor:pointer;transition:background .15s}
+.langsw button:hover{background:rgba(255,255,255,.18)}
+.langsw button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+@media(max-width:600px){header.top{flex-wrap:wrap}.langsw{width:100%;justify-content:flex-end;margin-top:-2px}.langsw button{padding:5px 14px;font-size:.85rem}}

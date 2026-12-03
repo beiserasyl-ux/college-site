@@ -1,0 +1,20 @@
+/* AI көмекші (Gemini) — тек өз класстары, сайттың басқа стиліне тимейді */
+.ai-fab{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);border:0;border-radius:999px;padding:12px 20px;font:700 1rem "PT Sans",system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 18px #0e3a7855;transition:transform .15s}
+.ai-fab:hover{transform:translateY(-2px)}
+.ai-panel{position:fixed;right:18px;bottom:18px;z-index:31;width:380px;max-width:calc(100vw - 24px);height:520px;max-height:calc(100vh - 36px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 36px #0e3a7855}
+.ai-panel[hidden]{display:none}
+.ai-head{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--navy);color:#fff;padding:12px 14px}
+.ai-head b{font:700 1.05rem "PT Serif",Georgia,serif}
+.ai-x{background:none;border:0;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;padding:0 4px}
+.ai-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#f6fafe}
+.ai-m{max-width:88%;padding:9px 13px;border-radius:14px;font-size:.96rem;line-height:1.5;white-space:pre-wrap;word-wrap:break-word}
+.ai-m.bot{align-self:flex-start;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.ai-m.me{align-self:flex-end;background:var(--navy);color:#fff}
+.ai-m.err{align-self:flex-start;background:#fff8e3;border-left:4px solid var(--gold);color:var(--ink)}
+.ai-m.wait{color:var(--mute)}
+.ai-note{padding:6px 14px;font-size:.78rem;color:var(--mute);background:#f6fafe;border-top:1px solid var(--line)}
+.ai-form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line);background:#fff;margin:0;border-radius:0;border-width:1px 0 0}
+.ai-form input{flex:1;min-width:0;font:inherit;padding:9px 12px;border:2px solid var(--line);border-radius:10px}
+.ai-form button{background:var(--navy);color:#fff;border:0;border-radius:10px;padding:0 16px;font:700 .95rem "PT Sans",sans-serif;cursor:pointer}
+.ai-form button:disabled{opacity:.5;cursor:default}
+@media(max-width:600px){.ai-fab{right:12px;bottom:12px;padding:11px 16px}.ai-panel{right:6px;bottom:6px;width:calc(100vw - 12px);height:calc(100vh - 12px);max-height:none}}

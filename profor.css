@@ -6,10 +6,6 @@
 .pf-eyebrow{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;color:var(--gold);margin:0 0 8px}
 .pf-hero h2{margin-bottom:.35em}
 
-.pf-bar{display:flex;justify-content:flex-end;margin:-6px 0 4px}
-.pf-bar .tools{margin:0}
-.pf-bar .tools button{padding:6px 16px}
-
 .pf-h3{margin:6px 0 14px}
 .pf-tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .pf-track{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;cursor:pointer;font:inherit;color:var(--ink);transition:transform .15s,border-color .15s}
@@ -121,6 +117,5 @@ li.pf-top .pf-rn{color:var(--blue)}
   .pf-sc{padding:16px 4px}
   .pf-ends{display:flex}
   .pf-dl div{grid-template-columns:minmax(0,1fr)}
-  .pf-bar{justify-content:flex-start}
 }
 @media(prefers-reduced-motion:reduce){#p-profor *{transition:none!important}}
