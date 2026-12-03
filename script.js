@@ -44,6 +44,27 @@ const f=$('#mailform');
 if(f)f.onsubmit=e=>{e.preventDefault();const d=new FormData(f);
  location.href='mailto:kolledzh2@vku.edu.kz?subject='+encodeURIComponent(tr('mailSubject')+d.get('name'))+'&body='+encodeURIComponent(d.get('msg')+'\n\n— '+d.get('name'))};
 
+/* ---------- мамандықтарға арналған жеке суреттер ---------- */
+const programImages={
+ pre:['img/prof-preschool.png','Мектепке дейінгі оқыту құралдары'],
+ pri:['img/prof-primary.png','Бастауышта оқыту құралдары'],
+ priab:['img/prof-primary-applied.png','Бастауыш білім берудегі заманауи технологиялар'],
+ pe:['img/prof-pe.png','Дене шынықтыру және спорт құралдары'],
+ peab:['img/prof-pe-applied.png','Спорттық талдау құралдары'],
+ kaz:['img/prof-kazakh.png','Қазақ тілі мен әдебиеті кітаптары'],
+ rus:['img/prof-russian.png','Орыс тілі мен әдебиеті кітаптары'],
+ eng:['img/prof-english.png','Шетел тілін үйрену құралдары'],
+ trn:['img/prof-translation.png','Аударма ісінің кәсіби құралдары'],
+ acc:['img/prof-accounting.png','Есеп және аудит құралдары'],
+ law:['img/prof-law.png','Құқықтану нышандары'],
+ sof:['img/prof-software.png','Бағдарламалық қамтамасыз ету жұмыс орны'],
+ lab:['img/prof-laboratory.png','Химиялық зертхана құралдары']
+};
+Object.entries(programImages).forEach(([id,[src,alt]])=>{
+ const img=document.querySelector(`#prog tr[data-pid="${id}"] .ph img`);
+ if(img){img.src=src;img.alt=alt;img.style.objectPosition='center'}
+});
+
 /* ---------- беттер ---------- */
 const go=()=>{let k=location.hash.slice(1);if(!$('#p-'+k))k='index';curPage=k;
  $$('.page').forEach(p=>p.hidden=p.id!=='p-'+k);

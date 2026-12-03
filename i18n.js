@@ -71,7 +71,7 @@ ru:{
  c_addr:"Усть-Каменогорск, ул. 30-й Гвардейской дивизии, 36",
  c_call:"Позвонить",c_mail:"Написать письмо",c_route:"Маршрут",
  form_h:"Отправить вопрос",form_name:"Ваше имя",form_msg:"Ваш вопрос",form_send:"Отправить на почту",
- footer:"© 2026 Высший колледж ВКУ имени Сарсена Аманжолова · Практическое задание"
+ footer:"© 2026 Высший колледж ВКУ имени Сарсена Аманжолова"
 },
 en:{
  count:"{n} programs shown",
@@ -137,5 +137,5 @@ en:{
  c_addr:"36, 30th Guards Division St., Ust-Kamenogorsk",
  c_call:"Call",c_mail:"Send an email",c_route:"Directions",
  form_h:"Send a question",form_name:"Your name",form_msg:"Your question",form_send:"Send by email",
- footer:"© 2026 Higher College of Sarsen Amanzholov East Kazakhstan University · Practical assignment"
+ footer:"© 2026 Higher College of Sarsen Amanzholov East Kazakhstan University"
 }};
